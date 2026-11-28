@@ -1,5 +1,6 @@
-## Кросс компилятор с нуля ! Это просто !
-https://ormcode.org     https://ormcode.github.io/ormcode
+## Кросс компилятор с нуля ! Это просто ! Ormcode !
+https://ormcode.org
+https://ormcode.github.io/ormcode
 
 <!--
 **ormcode/ormcode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
