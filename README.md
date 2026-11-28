@@ -1,4 +1,4 @@
-## Кросс компилятор с нуля ! Это просто .. ormcode !
+## Кросс-компилятор с нуля ! Это просто !
 https://ormcode.org
 
 https://ormcode.github.io/ormcode
